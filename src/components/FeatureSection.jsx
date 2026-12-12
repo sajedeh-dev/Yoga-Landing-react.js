@@ -54,7 +54,7 @@ function FeatureSection() {
       {/* button */}
       <div className="text-center mt-12">
         <button className="bg-[#FF862F] text-white cursor-pointer px-8 py-3 rounded-full font-medium hover:bg-orange-500 transition-colors relative ">
-          Bcome a partner
+          Start your journey
         </button>
         {/* <div className=" absolute -z-10 w-full h-full rounded-full bg-blue-600/50 blur-xl top-0 left-0"></div> */}
       </div>

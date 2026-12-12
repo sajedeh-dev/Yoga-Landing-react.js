@@ -14,7 +14,7 @@ function ScheduleSection() {
           whileInView="show"
           className=" md:w-1/2 w-full"
         >
-          <img src={SchedualImage} alt="schedual" className="w-full h-auto" />
+          <img src={SchedualImage} alt="Weekly class schedule overview" className="w-full h-auto" />
         </motion.div>
         {/* right */}
         <motion.div
@@ -23,19 +23,19 @@ function ScheduleSection() {
           whileInView="show"
           className="md:w-1/2 w-full"
         >
-          <p className="text-orange-500 text-2xl font-medium">SCHEDUAL</p>
+          <p className="text-orange-500 text-2xl font-medium">SCHEDULE</p>
           <h2 className="text-3xl md:text-4xl font-bold text-neutral-900 mt-4 mb-6  ">
             Discover Balance, Strength, <br />
             and Inner Peace Through the Practice of Yoga
           </h2>
           <p className="text-gray-600 mb-8">
-            Lorem ipsum dolor sit amet v Lorem ipsum dolor sit amet <br />
-            Lorem ipsum dolor sit amet v Lorem ipsum dolor sit amet <br />
-            Lorem ipsum dolor sit amet v Lorem ipsum dolor sit amet <br />
+            Morning flows, lunch-break stretches or evening meditation: pick the
+            classes that fit your day. Book in seconds, get reminders, and never
+            miss a session again.
           </p>
           <div className="flex  gap-2 hover:gap-6 transition-all duration-500   ">
             <a href="#" className=" text-orange-500 font-semibold  ">
-              Explore Scheduling Features
+              Explore class schedule
             </a>
             <GoArrowRight className="size-5 text-orange-500 mt-1 " />
           </div>

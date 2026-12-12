@@ -31,7 +31,7 @@ function PurposeSection() {
                 {
                 features.map((feature , index)=>(
                     <div key={index} className="flex items-center space-x-4">
-                        <div className="w-12 h-1 flex items-center justify-start">{feature.icon}</div>
+                        <div className="w-12 h-12 shrink-0 text-3xl flex items-center justify-start">{feature.icon}</div>
                         <div>
                             <h3 className="text-xl font-semibold text-gray-900 mb-2 ">{feature.title}</h3>
                             <p className="text-gray-600">{feature.description}</p>

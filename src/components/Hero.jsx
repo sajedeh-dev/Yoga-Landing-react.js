@@ -1,11 +1,26 @@
+import { useState } from "react";
 import heroImage from "../assets/hero-image.png";
 import { motion } from "framer-motion";
 import { fadeIn, textVariant } from "../utils/motion";
 
 function Hero() {
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState(null); // "success" | "error" | null
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+    if (!isValid) {
+      setStatus("error");
+      return;
+    }
+    setStatus("success");
+    setEmail("");
+  };
+
   return (
     <section
-      id="Home"
+      id="home"
       name="home"
       className="container  mx-auto flex flex-col md:flex-row justify-between items-center pt-44 px-4 sm:px-6 lg:px-8 "
     >
@@ -49,25 +64,49 @@ function Hero() {
           whileInView="show"
           className=" text-gray-600 text-lg md:text-xl max-w-xl "
         >
-          Get the most accurate leads,sales people training and
-          conversation,tools and more-all within the same one billing.
+          Guided classes, breathing practices and meditation designed to help
+          you move better, stress less and feel at home in your body.
         </motion.p>
-        <motion.div
+        <motion.form
           variants={fadeIn("up", 0.5)}
           initial="hidden"
           whileInView="show"
-          className="flex gap-3 max-w-md"
+          onSubmit={handleSubmit}
+          noValidate
+          className="max-w-md"
         >
-          <input
-            type="email"
-            placeholder="email address"
-            className=" flex-1 px-6 py-4 border
-             border-gray-200 rounded-xl focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
-          />
-          <button className="bg-[#FF862F] text-white px-8 py-4 rounded-xl hover:bg-orange-400 cursor-pointer transition-all hover:shadow-lg hover:shadow-orange-300">
-            →
-          </button>
-        </motion.div>
+          <div className="flex gap-3">
+            <input
+              type="email"
+              aria-label="Email address"
+              placeholder="Your email for a free trial class"
+              value={email}
+              onChange={(e) => {
+                setEmail(e.target.value);
+                setStatus(null);
+              }}
+              className=" flex-1 px-6 py-4 border
+               border-gray-200 rounded-xl focus:outline-none focus:border-orange-400 focus:ring-2 focus:ring-orange-100 transition-all"
+            />
+            <button
+              type="submit"
+              aria-label="Get a free trial class"
+              className="bg-[#FF862F] text-white px-8 py-4 rounded-xl hover:bg-orange-400 cursor-pointer transition-all hover:shadow-lg hover:shadow-orange-300"
+            >
+              →
+            </button>
+          </div>
+          {status === "success" && (
+            <p className="mt-3 text-sm text-green-600">
+              Great! We'll send your free class details soon.
+            </p>
+          )}
+          {status === "error" && (
+            <p className="mt-3 text-sm text-red-500">
+              Please enter a valid email address.
+            </p>
+          )}
+        </motion.form>
       </div>
       {/* right col */}
       <motion.div
@@ -79,7 +118,7 @@ function Hero() {
         <div className=" relative">
           <img
             src={heroImage}
-            alt="hero image"
+            alt="Woman meditating in a yoga pose"
             className="rounded-lg relative z-10 hover:scale-[1.02] transition-transform duration-300"
           />
         </div>

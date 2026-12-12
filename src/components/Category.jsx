@@ -1,6 +1,7 @@
 import yaga1 from "../assets/yaga1.png";
 import yaga2 from "../assets/yaga2.png";
 import yaga3 from "../assets/yaga3.png";
+import yaga4 from "../assets/yaga4.png";
 
 
 
@@ -8,28 +9,28 @@ function Category() {
   const cards = [
     {
       title: "Meditation",
-      description: "Lorem ipsum dolor sit amet consectetur.",
+      description: "Quiet the mind and build focus with guided sessions.",
       image: yaga1,
     },
     {
       title: "Yoga Flow",
-      description: "Nec id fringilla vestibulum commodo.",
+      description: "Link breath and movement in energizing sequences.",
       image: yaga2,
     },
     {
       title: "Mindfulness",
-      description: "Morbi viverra dignissim et sapien .",
+      description: "Stay present and reduce stress in everyday life.",
       image: yaga3,
     },
     {
       title: "Breathing",
-      description: "Suspendisse potenti in faucibus.",
-      image: yaga2,
+      description: "Simple breathing techniques to calm and recharge.",
+      image: yaga4,
     },
   ];
 
   return (
-    <section className="container  mx-auto flex flex-col gap-6 md:gap-0 md:flex-row justify-between items-center pt-20 mb-20 px-4 sm:px-6 lg:px-8 ">
+    <section className="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-20 mb-20 px-4 sm:px-6 lg:px-8">
       
       {cards.map((card, index) => {
         return (
@@ -41,10 +42,11 @@ function Category() {
             
               src={card.image}
               alt={card.title}
-              className="w-h-60 h-60 mx-auto mb-8 "
+              loading="lazy"
+              className="h-60 w-full object-contain mx-auto mb-8"
             />
             <h2 className="text-xl mb-4 text-left text-orange-400  font-semibold">{card.title}</h2>
-            <p className="text-sm text-gray-500">{card.description}</p>
+            <p className="text-sm text-left text-gray-500">{card.description}</p>
           </div>
         );
       })}

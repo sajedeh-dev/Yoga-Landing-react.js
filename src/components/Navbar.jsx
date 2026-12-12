@@ -33,7 +33,12 @@ function Navbar() {
         </div>
 
         {/* mobile menu button */}
-        <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="md:hidden p-2">
+        <button
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+          className="md:hidden p-2"
+          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={isMenuOpen}
+        >
           {isMenuOpen ? <HiX className="size-6" /> : <HiMenu className="size-6" />}
         </button>
 
@@ -73,7 +78,7 @@ function Navbar() {
 
       {/* mobile menu items */}
       {isMenuOpen && (
-        <div className="md:hidden bg-white border-top border-gray-100 py-4">
+        <div className="md:hidden bg-white border-t border-gray-100 py-4">
           <div className="container mx-auto px-4 space-y-3">
             {navLinks.map((link) => (
               <Link
@@ -86,7 +91,7 @@ function Navbar() {
                 onSetActive={(to) => setActiveLink(to)}
                 onClick={() => setIsMenuOpen(false)}
                 className={`block text-sm font-medium py-2 cursor-pointer ${
-                  activeLink === link.to ? "text-blue-600" : "text-gray-600 hover:text-gray-900"
+                  activeLink === link.to ? "text-orange-600" : "text-gray-600 hover:text-gray-900"
                 }`}
               >
                 {link.label}
@@ -101,7 +106,7 @@ function Navbar() {
               spy={true}
               onSetActive={(to) => setActiveLink(to)}
               onClick={() => setIsMenuOpen(false)}
-              className="w-full block text-center bg-[#FF862F] text-white py-2.5 px-3 rounded-lg hover:bg-orange-600 text-sm font-medium transition-all hover:shadow-lg hover:shadow-blue-100 cursor-pointer"
+              className="w-full block text-center bg-[#FF862F] text-white py-2.5 px-3 rounded-lg hover:bg-orange-600 text-sm font-medium transition-all hover:shadow-lg hover:shadow-orange-300 cursor-pointer"
             >
               Get in touch
             </Link>

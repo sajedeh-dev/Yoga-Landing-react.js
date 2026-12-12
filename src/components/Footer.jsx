@@ -12,7 +12,7 @@ const Footer = () => {
       { name: 'Contact Us', href: '#' },
     ],
     getHelp: [
-      { name: 'Support Carrer', href: '#' },
+      { name: 'Careers', href: '#' },
       { name: '24h Service', href: '#' },
       { name: 'Quick Chat', href: '#' },
     ],
@@ -34,7 +34,7 @@ const Footer = () => {
       whileInView="show"
       className="bg-gray-50"
     >
-      <div className="section-container">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <motion.div 
           variants={fadeIn('up', 0.3)}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12"
@@ -48,15 +48,15 @@ const Footer = () => {
               variants={fadeIn('down', 0.5)}
               className="flex items-center gap-1 mb-6"
             >
-              <div className="w-4 h-4 bg-blue-600 rounded-full opacity-75"></div>
-              <div className="w-4 h-4 bg-red-500 rounded-full -ml-2"></div>
-              <span className="text-xl font-medium ml-1">The Next Design</span>
+              <div className="w-4 h-4 bg-[#303030] rounded-full opacity-75"></div>
+              <div className="w-4 h-4 bg-[#FF862F] rounded-full -ml-2"></div>
+              <span className="text-xl font-bold text-orange-600 ml-1">GOYOGA</span>
             </motion.div>
             <motion.p 
               variants={fadeIn('up', 0.6)}
               className="text-gray-600 mb-6"
             >
-              The copy warned the Little Blind Text, that where it came from it would have been rewritten a thousand times.
+              Yoga classes for every body and every level. Breathe deeper, move freer and find your balance with us.
             </motion.p>
             <motion.div 
               variants={fadeIn('up', 0.7)}
@@ -141,13 +141,13 @@ const Footer = () => {
               variants={fadeIn('right', 1.0)}
               className="text-gray-600 text-sm"
             >
-              Copyright © {new Date().getFullYear()} codetutorbd.com
+              Copyright © {new Date().getFullYear()} GOYOGA. All rights reserved.
             </motion.p>
-            <motion.p 
+            <motion.p
               variants={fadeIn('left', 1.0)}
               className="text-gray-600 text-sm"
             >
-              Created by Md Al Mamun
+              Built with React, Tailwind CSS & Framer Motion
             </motion.p>
           </motion.div>
         </motion.div>

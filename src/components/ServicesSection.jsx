@@ -20,18 +20,18 @@ function ServicesSection() {
     {
       icon: <FiSettings className="w-8 h-8 text-red-400" />,
       title: "Yoga for Everyone",
-      description: "Little Blind Text should turn around and return.From beginners to advanced.",
+      description: "Classes for every level, from your very first pose to advanced practice.",
       link: "#learn-more",
     },
     {
       icon: <BiTime className="w-8 h-8 text-cyan-400" />,
-      title: "Infographics",
-      description: "Nothing the copy said could convince her.",
+      title: "Flexible Scheduling",
+      description: "Join live classes or practice on demand, whenever it suits you.",
       link: "#learn-more",
     },
   ];
   return (
-    <section id="services" name="services" className="py-20 container mx-auto sm:px-6 lg-px-8">
+    <section id="services" name="services" className="py-20 container mx-auto sm:px-6 px-4 lg:px-8">
       <div className=" flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-24 ">
         {/* header */}
         <div className=" md:w-1/3 w-full ">
@@ -46,13 +46,13 @@ function ServicesSection() {
               <div className="w-5 h-5 rounded-full bg-indigo-100 flex items-center justify-center  ">
                 <div className="w-2.5 h-2.5 rounded-full bg-indigo-600  "></div>
               </div>
-              <span className="text-gray-600">UX design content strategy</span>
+              <span className="text-gray-600">Certified, experienced instructors</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-5 h-5 rounded-full bg-indigo-100 flex items-center justify-center  ">
                 <div className="w-2.5 h-2.5 rounded-full bg-indigo-600  "></div>
               </div>
-              <span className="text-gray-600">Development bring</span>
+              <span className="text-gray-600">Personal plans for your goals</span>
             </div>
           </div>
           <button className="mt-8 bg-[#FF862F] text-white px-8 py-3 cursor-pointer rounded-full hover:bg-orange-500 transition-colors">
