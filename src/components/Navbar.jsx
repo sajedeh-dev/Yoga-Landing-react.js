@@ -13,6 +13,7 @@ function Navbar() {
   const navLinks = [
     { to: "home", label: "Home" },
     { to: "about", label: "About Us" },
+    { to: "breathe", label: "Breathe" },
     { to: "services", label: "Services" },
     { to: "testimonial", label: "Testimonial" },
   ];

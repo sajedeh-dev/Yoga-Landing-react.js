@@ -12,6 +12,7 @@ import TestimonialSection from "./components/TestimonialSection";
 import NewaLetterService from "./components/NewaLetterService";
 import Footer from "./components/Footer";
 import Category from "./components/Category";
+import BreathingSection from "./components/BreathingSection";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
         <PerpuseSection/>
         <FeatureSection/>
         <Category/>
+        <BreathingSection/>
         <ScheduleSection/>
         <MonitorSection/>
         <PricingSection/>
